@@ -301,6 +301,8 @@ Success:
 
 # Research Questions
 
+- [Individual specialization, collective capability](EXPERTISE_TRANSFER.md) — candidate operational transfer and independent-agency evaluation (2026-12-12).
+
 - Can agency generation be measured?
 - Can AI systems optimize for user independence?
 - Can reinforcement learning reward future capability instead of immediate satisfaction?
